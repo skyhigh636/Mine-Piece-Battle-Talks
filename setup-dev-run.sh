@@ -8,6 +8,7 @@ if [[ -z "$mods_dir" || ! -d "$mods_dir" ]]; then
     exit 2
 fi
 
+mods_dir="$(cd "$mods_dir" && pwd)"
 project_dir="$(cd "$(dirname "$0")" && pwd)"
 libs_dir="$project_dir/libs"
 mkdir -p "$libs_dir"
